@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+</head>
+<body>
+    <h2>Event Registration Form</h2>
+
+    <form action="/submit" method="POST">
+        
+        <!-- Full Name -->
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" required><br><br>
+
+        <!-- Email -->
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <!-- Phone -->
+        <label>Phone Number:</label><br>
+        <input type="text" name="phone" required><br><br>
+
+        <!-- Select Event -->
+        <label>Select Event:</label><br>
+        <select name="event" required>
+            <option value="">--Choose Event--</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Seminar">Seminar</option>
+            <option value="Hackathon">Hackathon</option>
+            <option value="Webinar">Webinar</option>
+        </select><br><br>
+
+        <!-- Checkboxes -->
+        <label>Preferences:</label><br>
+        <input type="checkbox" name="preferences" value="Email Updates"> Email Updates<br>
+        <input type="checkbox" name="preferences" value="SMS Alerts"> SMS Alerts<br>
+        <input type="checkbox" name="preferences" value="Newsletter"> Newsletter<br><br>
+
+        <!-- Terms Checkbox -->
+        <input type="checkbox" required> I agree to the terms and conditions<br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+</html>
